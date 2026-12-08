@@ -1,0 +1,17 @@
+{
+  "selected_model": "Histogram gradient boosting",
+  "selection_metric": "validation MAE (all positive prices)",
+  "test_metrics": {
+    "mae": 55.559730066992635,
+    "rmse": 171.04293448031393,
+    "r2": 0.19973457066702027,
+    "mae_under_train_p99": 44.5723849806423
+  },
+  "tracking_enabled": true,
+  "data_access": "S3",
+  "registered_model": "StayWiseAirbnbPrice",
+  "version": "2",
+  "run_id": "5a4d98976918428f9b7ce86c533b0652",
+  "alias": "champion",
+  "registry_reload_verified": true
+}

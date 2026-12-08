@@ -1,0 +1,1 @@
+"""StayWise price prediction project."""

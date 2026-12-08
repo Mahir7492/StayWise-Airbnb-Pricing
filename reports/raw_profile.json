@@ -1,0 +1,34 @@
+{
+  "shape": [
+    48895,
+    16
+  ],
+  "missing_values": {
+    "id": 0,
+    "name": 16,
+    "host_id": 0,
+    "host_name": 21,
+    "neighbourhood_group": 0,
+    "neighbourhood": 0,
+    "latitude": 0,
+    "longitude": 0,
+    "room_type": 0,
+    "price": 0,
+    "minimum_nights": 0,
+    "number_of_reviews": 0,
+    "last_review": 10052,
+    "reviews_per_month": 10052,
+    "calculated_host_listings_count": 0,
+    "availability_365": 0
+  },
+  "price_summary": {
+    "count": 48895.0,
+    "mean": 152.7206871868289,
+    "std": 240.15416974718758,
+    "min": 0.0,
+    "50%": 106.0,
+    "95%": 355.0,
+    "99%": 799.0,
+    "max": 10000.0
+  }
+}

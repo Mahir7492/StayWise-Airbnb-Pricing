@@ -1,0 +1,13 @@
+{
+  "raw_rows": 48895,
+  "duplicate_ids_removed": 0,
+  "nonpositive_or_invalid_prices_removed": 11,
+  "clean_rows": 48884,
+  "train_rows_before_outlier_filter": 29330,
+  "train_rows_used": 29036,
+  "training_outliers_removed": 294,
+  "training_price_p99": 797.8399999999965,
+  "validation_rows": 9777,
+  "test_rows": 9777,
+  "dataset_fingerprint": "edd01606c078485666ec474c781ac37492fb860daf7ee4021b5e7668d1ae8431"
+}

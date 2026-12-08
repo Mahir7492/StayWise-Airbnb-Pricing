@@ -1,0 +1,9 @@
+# Tested core versions; Python 3.12 recommended
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.8.0
+matplotlib>=3.9,<4
+mlflow==3.8.1
+boto3>=1.35,<2
+joblib>=1.4,<2
+SQLAlchemy>=2.0,<2.1
